@@ -429,24 +429,31 @@
           </button>
           <button
             type="button"
-            data-filter="calcados"
+            data-filter="calcados-festa"
             class="vitrine-filter-btn px-4 py-2.5 rounded-full text-xs font-medium tracking-wide bg-transparent text-espresso border border-espresso/20 hover:border-espresso transition-all cursor-pointer"
           >
-            Calçados &amp; Salto
+            Festas &amp; Salto
+          </button>
+          <button
+            type="button"
+            data-filter="calcados-conforto"
+            class="vitrine-filter-btn px-4 py-2.5 rounded-full text-xs font-medium tracking-wide bg-transparent text-espresso border border-espresso/20 hover:border-espresso transition-all cursor-pointer"
+          >
+            Conforto &amp; Verão
           </button>
           <button
             type="button"
             data-filter="moda-feminina"
             class="vitrine-filter-btn px-4 py-2.5 rounded-full text-xs font-medium tracking-wide bg-transparent text-espresso border border-espresso/20 hover:border-espresso transition-all cursor-pointer"
           >
-            Moda Feminina
+            Moda Feminina &amp; Jeans
           </button>
           <button
             type="button"
-            data-filter="acessorios-intima"
+            data-filter="beleza-intima"
             class="vitrine-filter-btn px-4 py-2.5 rounded-full text-xs font-medium tracking-wide bg-transparent text-espresso border border-espresso/20 hover:border-espresso transition-all cursor-pointer"
           >
-            Acessórios &amp; Íntima
+            Beleza &amp; Íntima
           </button>
           <button
             type="button"
@@ -781,127 +788,110 @@
     const VITRINES_DATA = [
       {
         id: 1,
-        filter: 'calcados',
-        tag: 'Cofre de Calçados · Coleção Festas & Verão',
-        title: 'Sandálias & Rasteiras',
-        description: 'Sandálias de salto, modelos cristal, dourados, flatforms e rasteirinhas com brilho. Elegância e conforto para todas as ocasiões.',
+        filter: 'calcados-festa',
+        tag: 'Cofre Festas & Celebrações · Brilho & Salto',
+        title: 'Sandálias de Festa & Glamour',
+        description: 'Sandálias cravejadas em brilho, salto bloco cristal e acabamentos metalizados dourados e ostra para brilhar nas festas.',
         coverImg: 'novo1.jpg',
         items: [
           { name: 'Sandália Dourada com Brilhos', brand: 'Coleção Festas', price: 'R$ 179,90', note: 'Tiras cruzadas cravejadas em brilho e salto bloco confortável.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo1.jpg' }] },
-          { name: 'Sandália Brown com Brilho', brand: 'Edição Especial', price: 'R$ 179,90', note: 'Tom terroso sofisticado com tiras iluminadas e bico quadrado.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo2.jpg' }] },
-          { name: 'Sandália Ostra com Brilho', brand: 'Coleção Festas', price: 'R$ 199,90', note: 'Design assimétrico envolvente em tom ostra perolado.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo3.jpg' }] },
+          { name: 'Sandália Brown com Brilho', brand: 'Edição Especial', price: 'R$ 179,90', note: 'Tom marrom sofisticado com tiras iluminadas e bico quadrado.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo2.jpg' }] },
+          { name: 'Sandália Ostra com Brilho', brand: 'Coleção Festas', price: 'R$ 199,90', note: 'Design assimétrico envolvente em tom ostra perolado com strass.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo3.jpg' }] },
           { name: 'Sandália Metalizada Dourada', brand: 'Beira Rio', price: 'R$ 179,90', note: 'Salto bloco cristal transparente e acabamento dourado luminoso.', sizes: ['35', '36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo22.jpg' }] },
-          { name: 'Sandália Dourada Tiras Duplas', brand: 'Modare Ultraconforto', price: 'R$ 169,90', note: 'Palmilha anatômica macia com salto baixo estável.', sizes: ['35', '36', '37', '39'], angles: [{ label: 'Destaque', src: 'novo17.jpg' }] },
+          { name: 'Sandália Dourada Tiras Duplas', brand: 'Modare Ultraconforto', price: 'R$ 169,90', note: 'Palmilha anatômica macia com salto bloco baixo e fivela ajustável.', sizes: ['35', '36', '37', '39'], angles: [{ label: 'Destaque', src: 'novo17.jpg' }] },
           { name: 'Sandália Black Salto Cristal', brand: 'Beira Rio', price: 'Consulte na loja', note: 'Tira frontal em strass fumê e salto geométrico translúcido.', sizes: ['36', '37', '38', '39'], angles: [{ label: 'Destaque', src: 'novo7.jpg' }] },
-          { name: 'Sandália Black Clássica', brand: 'Modare Ultraconforto', price: 'R$ 169,90', note: 'Fivela dourada e palmilha de alto conforto para eventos e trabalho.', sizes: ['36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo19.jpg' }] },
-          { name: 'Sandália Off com Detalhe Dourado', brand: 'Modare Ultraconforto', price: 'R$ 159,90', note: 'Contraste elegante entre o off-white e a tira metalizada dourada.', sizes: ['34', '36', '37'], angles: [{ label: 'Destaque', src: 'novo21.jpg' }] },
-          { name: 'Sandália Off com Dourado Flatform', brand: 'Beira Rio', price: 'R$ 169,90', note: 'Solado leve com detalhe metalizado no dedo.', sizes: ['36', '37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo13.jpg' }] },
-          { name: 'Papete Modare Brilho Dourado', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Duas tiras com aplicação de brilho e esferas massageadoras.', sizes: ['35', '39'], angles: [{ label: 'Destaque', src: 'novo11.jpg' }] },
-          { name: 'Papete Modare Brilho Black', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Conforto absoluto com tiras cravejadas em grafite.', sizes: ['36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo12.jpg' }] },
-          { name: 'Sandália Nude Pedraria', brand: 'Beira Rio', price: 'R$ 169,90', note: 'Plataforma leve com pedrarias orgânicas na tira central.', sizes: ['35', '36', '37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo23.jpg' }] },
-          { name: 'Sandália Modare Pedras Naturais', brand: 'Modare Ultraconforto', price: 'R$ 159,90', note: 'Tecnologia Reflex Sense, Gel Tech e ponto de conforto no joanete.', sizes: ['36', '37', '40'], angles: [{ label: 'Destaque', src: 'novo18.jpg' }] },
-          { name: 'Sandália Modare Ultraconforto Marrom', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Palmilha Reflex Sense, forro antibacteriano e calce fácil.', sizes: ['37', '39'], angles: [{ label: 'Destaque', src: 'novo15.jpg' }] },
-          { name: 'Sandália Modare Off Tiras Cruzadas', brand: 'Modare Ultraconforto', price: 'R$ 169,90', note: 'Último par disponível no 36 com detalhe dourado.', sizes: ['36'], angles: [{ label: 'Destaque', src: 'novo20.jpg' }] },
-          { name: 'Sandália Beira Rio Tachas Off', brand: 'Beira Rio', price: 'Consulte na loja', note: 'Tiras com tachas douradas e solado anatômico.', sizes: ['35', '37', '38', '40'], angles: [{ label: 'Destaque', src: 'novo5.jpg' }] },
-          { name: 'Rasteira Beira Rio Marrom Tachas', brand: 'Beira Rio', price: 'R$ 139,90', note: 'Aplicações metálicas e ajuste traseiro prático.', sizes: ['35', '36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo14.jpg' }] },
-          { name: 'Rasteira Beira Rio Preta Tachas', brand: 'Beira Rio', price: 'R$ 139,90', note: 'Versátil e elegante para acompanhar produções diurnas.', sizes: ['35', '36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo16.jpg' }] },
-          { name: 'Chinelo Tamanco Laço Caramelo', brand: 'Moleca / Beira Rio', price: 'R$ 159,90', note: 'Plataforma leve com nó frontal delicado.', sizes: ['34', '37', '38'], angles: [{ label: 'Destaque', src: 'novo6.jpg' }] },
-          { name: 'Slide Laço Animal Print Suave', brand: 'Última Unidade', price: 'R$ 149,90', note: 'Último par no 34 com acabamento acetinado.', sizes: ['34'], angles: [{ label: 'Destaque', src: 'novo4.jpg' }] },
-          { name: 'Chinelo Top com Brilho Black', brand: 'Edição Verão', price: 'R$ 99,90', note: 'Tiras finas iluminadas para máxima praticidade.', sizes: ['34', '35', '36', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo8.jpg' }] }
+          { name: 'Sandália Black Clássica Salto Bloco', brand: 'Modare Ultraconforto', price: 'R$ 169,90', note: 'Fivela dourada e palmilha de alto conforto para eventos e trabalho.', sizes: ['36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo19.jpg' }] },
+          { name: 'Sandália Off com Detalhe Dourado', brand: 'Modare Ultraconforto', price: 'R$ 159,90', note: 'Contraste elegante entre o off-white e a tira metalizada dourada.', sizes: ['34', '36', '37'], angles: [{ label: 'Destaque', src: 'novo21.jpg' }] }
         ]
       },
       {
         id: 2,
-        filter: 'calcados',
-        tag: 'Cofre Shoes Sale',
-        title: 'Shoes Sale | Preços Especiais',
-        description: 'Scarpins, saltos, sandálias e calçados selecionados com descontos especiais. Seus modelos favoritos por preços que surpreendem!',
-        coverImg: 'scarpinblack.jpg',
+        filter: 'calcados-conforto',
+        tag: 'Cofre Ultraconforto & Rasteiras · Verão',
+        title: 'Papetes, Rasteiras & Flatforms',
+        description: 'Tecnologia Modare Ultraconforto, papetes cravejadas, rasteiras Beira Rio com tachas e tamancos leves para o dia a dia.',
+        coverImg: 'novo11.jpg',
         items: [
-          { name: 'Scarpin Black Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Clássico indispensável de bico fino e salto bloco estável.', sizes: ['35', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinblack.jpg' }] },
-          { name: 'Scarpin Chocolate Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Tom café profundo que harmoniza com alfaiataria e tons terrosos.', sizes: ['35', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinchocolate.jpg' }] },
-          { name: 'Scarpin Nude Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Alonga a silhueta com suavidade e elegância atemporal.', sizes: ['37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinnude.jpg' }] },
-          { name: 'Chinelo Tamanco Off-White', brand: 'Shoes Sale', price: 'R$ 139,90', note: 'Tira larga matelassê confortável para o dia a dia.', sizes: ['35', '36', '37', '38'], angles: [{ label: 'Destaque', src: 'novo10.jpg' }] }
+          { name: 'Papete Modare Brilho Dourado', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Duas tiras com aplicação de brilho e esferas massageadoras.', sizes: ['35', '39'], angles: [{ label: 'Destaque', src: 'novo11.jpg' }] },
+          { name: 'Papete Modare Brilho Black', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Conforto absoluto com tiras cravejadas em grafite.', sizes: ['36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo12.jpg' }] },
+          { name: 'Sandália Off com Dourado Flatform', brand: 'Beira Rio', price: 'R$ 169,90', note: 'Solado leve com detalhe metalizado dourado no dedo.', sizes: ['36', '37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo13.jpg' }] },
+          { name: 'Sandália Nude Pedraria', brand: 'Beira Rio', price: 'R$ 169,90', note: 'Plataforma leve com pedrarias orgânicas na tira central.', sizes: ['35', '36', '37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo23.jpg' }] },
+          { name: 'Sandália Modare Pedras Naturais', brand: 'Modare Ultraconforto', price: 'R$ 159,90', note: 'Palmilha Reflex Sense, Gel Tech e ponto de conforto no joanete.', sizes: ['36', '37', '40'], angles: [{ label: 'Destaque', src: 'novo18.jpg' }] },
+          { name: 'Sandália Modare Ultraconforto Marrom', brand: 'Modare Ultraconforto', price: 'R$ 139,90', note: 'Palmilha Reflex Sense, forro antibacteriano e calce fácil.', sizes: ['37', '39'], angles: [{ label: 'Destaque', src: 'novo15.jpg' }] },
+          { name: 'Sandália Modare Off Tiras Cruzadas', brand: 'Modare · Último Par', price: 'R$ 169,90', note: 'Último par disponível no 36 com detalhe dourado.', sizes: ['36'], angles: [{ label: 'Destaque', src: 'novo20.jpg' }] },
+          { name: 'Sandália Beira Rio Tachas Off', brand: 'Beira Rio', price: 'Consulte na loja', note: 'Tiras com tachas douradas e solado anatômico.', sizes: ['35', '37', '38', '40'], angles: [{ label: 'Destaque', src: 'novo5.jpg' }] },
+          { name: 'Rasteira Beira Rio Marrom Tachas', brand: 'Beira Rio', price: 'R$ 139,90', note: 'Aplicações metálicas e ajuste traseiro prático.', sizes: ['35', '36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo14.jpg' }] },
+          { name: 'Rasteira Beira Rio Preta Tachas', brand: 'Beira Rio', price: 'R$ 139,90', note: 'Versátil e elegante para acompanhar produções diurnas.', sizes: ['35', '36', '37', '39', '40'], angles: [{ label: 'Destaque', src: 'novo16.jpg' }] },
+          { name: 'Chinelo Tamanco Laço Caramelo', brand: 'Conforto Verão', price: 'R$ 159,90', note: 'Plataforma leve com nó frontal delicado.', sizes: ['34', '37', '38'], angles: [{ label: 'Destaque', src: 'novo6.jpg' }] },
+          { name: 'Slide Laço Animal Print Suave', brand: 'Último no 34', price: 'R$ 149,90', note: 'Último par no 34 com acabamento acetinado.', sizes: ['34'], angles: [{ label: 'Destaque', src: 'novo4.jpg' }] },
+          { name: 'Chinelo Top com Brilho Black', brand: 'Edição Verão', price: 'R$ 99,90', note: 'Tiras finas iluminadas para máxima praticidade.', sizes: ['34', '35', '36', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'novo8.jpg' }] }
         ]
       },
       {
         id: 3,
-        filter: 'calcados',
-        tag: 'Cofre Última Chance',
-        title: 'Última Chance | Botas R$ 99,90',
-        description: 'É agora ou nunca! Botas e coturnos selecionados por apenas R$ 99,90. Uma oportunidade especial para garantir seus favoritos!',
-        coverImg: 'estilo5.jpg',
-        items: [
-          { name: 'Bota Cano Curto Salto Bloco', brand: 'Última Chance · Valor Único', price: 'R$ 99,90', note: 'Acabamento macio e zíper lateral.', sizes: ['35', '36', '37', '38'], angles: [{ label: 'Destaque', src: 'estilo5.jpg' }] },
-          { name: 'Coturno Urbano Tratorado', brand: 'Última Chance · Valor Único', price: 'R$ 99,90', note: 'Estilo marcante e solado aderente.', sizes: ['35', '36', '37', '39'], angles: [{ label: 'Destaque', src: 'estilo6.jpg' }] }
-        ]
-      },
-      {
-        id: 4,
-        filter: 'acessorios-intima',
-        tag: 'Cofre Acessórios & Bolsas',
-        title: 'Acessórios & Bolsas',
-        description: 'Bolsas estruturadas, carteiras, brincos, cintos e acessórios que complementam e valorizam qualquer produção.',
-        coverImg: 'novo9.jpg',
-        items: [
-          { name: 'Gloss Ted Vivai Mel', brand: 'Beleza & Charme', price: 'R$ 14,90', note: 'Embalagem colecionável em formato de potinho de mel com brilho labial hidratante.', sizes: ['Único'], angles: [{ label: 'Detalhe', src: 'novo9.jpg' }] }
-        ]
-      },
-      {
-        id: 5,
-        filter: 'fitness-masculino',
-        tag: 'Cofre Fitness & Casual Libidus',
-        title: 'Fitness & Casual | Libidus',
-        description: 'Do fitness ao casual, do conforto do dia a dia à produção para um evento especial. Peças versáteis e modernas.',
-        coverImg: 'estilo8.jpg',
-        items: []
-      },
-      {
-        id: 6,
-        filter: 'fitness-masculino',
-        tag: 'Cofre Moda Masculina',
-        title: 'Moda Masculina | Fitness & Casual',
-        description: 'Do treino à rotina, do básico ao estiloso. Moda masculina fitness e casual com peças confortáveis e versáteis.',
-        coverImg: 'estilo10.jpg',
-        items: [
-          { name: 'Linha Casual & Esportiva Masculina', brand: 'Oposição / Don Carli / Libídus', price: 'Consulte na loja', note: 'Camisetas, bermudas tecnológicas e polos.', sizes: ['P', 'M', 'G', 'GG'], angles: [{ label: 'Destaque', src: 'estilo10.jpg' }] }
-        ]
-      },
-      {
-        id: 7,
         filter: 'moda-feminina',
-        tag: 'Cofre Primavera Verão',
-        title: 'Primavera Verão | Estilo & Atitude',
-        description: 'Linha jeans, vestidos, saias, t-shirts e muito mais. Tendências e novidades que traduzem o melhor da moda feminina.',
+        tag: 'Cofre Primavera Verão · Conjuntos & Vestidos',
+        title: 'Conjuntos Autorais & Vestidos',
+        description: 'Conjunto Poá, Tropical Tucanos, Macaquinho Botânico e Vestidos leves com estampas exclusivas e amarração nas costas.',
         coverImg: 'novo26.jpg',
         items: [
           { name: 'Conjunto Poá Amarração Costas', brand: 'Primavera Verão', price: 'R$ 129,90', note: 'Cropped ombro a ombro com laço traseiro e short-saia transpassado.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Frente', src: 'novo26.jpg' }, { label: 'Costas & Espelho', src: 'novo31.jpg' }] },
           { name: 'Conjunto Tropical Tucanos', brand: 'Primavera Verão', price: 'R$ 129,90', note: 'Blusa lenço com estampa exclusiva de tucanos e folhagens + short.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Frente', src: 'novo27.jpg' }, { label: 'Perfil', src: 'novo28.jpg' }, { label: 'Completo', src: 'novo29.jpg' }] },
           { name: 'Macaquinho Estampa Botânica Preto & Dourado', brand: 'Primavera Verão', price: 'Consulte na loja', note: 'Recorte estratégico nas costas com amarração em laço.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Frente', src: 'novo30.jpg' }, { label: 'Costas', src: 'novo32.jpg' }] },
           { name: 'Conjunto Listrado Saia Envelope', brand: 'Primavera Verão', price: 'Consulte na loja', note: 'Cropped de mangas bufantes e short-saia com amarração lateral.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Destaque', src: 'novo24.jpg' }] },
-          { name: 'Vestido Curto Floral Araras', brand: 'Primavera Verão', price: 'Consulte na loja', note: 'Modelagem fluida e rodada com estampa tropical vibrante.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Destaque', src: 'novo25.jpg' }] },
-          { name: 'Look Completo Jeans & Regata Canelada', brand: 'Linha Jeans Estilo', price: 'Peças a partir de R$ 79,90', note: 'Regata (R$ 79,90), Wide Leg (R$ 199,90), Short Jeans (R$ 209,90).', sizes: ['36', '38', '40', '42'], angles: [{ label: 'Composição', src: 'novo10.jpg' }] }
+          { name: 'Vestido Curto Floral Araras', brand: 'Primavera Verão', price: 'Consulte na loja', note: 'Modelagem fluida e rodada com estampa tropical vibrante.', sizes: ['P', 'M', 'G'], angles: [{ label: 'Destaque', src: 'novo25.jpg' }] }
         ]
       },
       {
-        id: 8,
+        id: 4,
+        filter: 'moda-feminina',
+        tag: 'Cofre Linha Jeans & Básicos Nobres',
+        title: 'Denim Estonado & Looks Completos',
+        description: 'Calça Wide Leg, Short Jeans estonado, Regata canelada ajustada e Tamanco Off-White coordenados para produções modernas.',
+        coverImg: 'novo10.jpg',
+        items: [
+          { name: 'Look Completo Jeans Estonado & Regata', brand: 'Estilo & Atitude', price: 'A partir de R$ 79,90', note: 'Regata ajustada (R$ 79,90), Calça Wide Leg (R$ 199,90) e Short Jeans (R$ 209,90).', sizes: ['36', '38', '40', '42'], angles: [{ label: 'Composição Completa', src: 'novo10.jpg' }] },
+          { name: 'Chinelo Tamanco Matelassê Off-White', brand: 'Coordenação do Look', price: 'R$ 139,90', note: 'Tira larga acolchoada com detalhe dourado lateral.', sizes: ['35', '36', '37', '38'], angles: [{ label: 'No Look', src: 'novo10.jpg' }] }
+        ]
+      },
+      {
+        id: 5,
+        filter: 'calcados-festa',
+        tag: 'Cofre Shoes Sale & Última Chance',
+        title: 'Shoes Sale | Scarpins & Botas',
+        description: 'Scarpins salto bloco de R$ 159,90 por R$ 119,90 e botas selecionadas na campanha Última Chance por R$ 99,90.',
+        coverImg: 'scarpinblack.jpg',
+        items: [
+          { name: 'Scarpin Black Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Clássico indispensável de bico fino e salto bloco estável.', sizes: ['35', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinblack.jpg' }] },
+          { name: 'Scarpin Chocolate Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Tom café profundo que harmoniza com alfaiataria.', sizes: ['35', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinchocolate.jpg' }] },
+          { name: 'Scarpin Nude Salto Bloco', brand: 'De R$ 159,90 por R$ 119,90', price: 'R$ 119,90', note: 'Alonga a silhueta com suavidade e elegância atemporal.', sizes: ['37', '38', '39', '40'], angles: [{ label: 'Destaque', src: 'scarpinnude.jpg' }] },
+          { name: 'Bota Cano Curto Salto Bloco', brand: 'Última Chance · Valor Único', price: 'R$ 99,90', note: 'Acabamento macio e zíper lateral.', sizes: ['35', '36', '37', '38'], angles: [{ label: 'Destaque', src: 'estilo5.jpg' }] },
+          { name: 'Coturno Urbano Tratorado', brand: 'Última Chance · Valor Único', price: 'R$ 99,90', note: 'Estilo marcante e solado aderente.', sizes: ['35', '36', '37', '39'], angles: [{ label: 'Destaque', src: 'estilo6.jpg' }] }
+        ]
+      },
+      {
+        id: 6,
+        filter: 'beleza-intima',
+        tag: 'Cofre Beleza, Acessórios & Íntima',
+        title: 'Beleza, Acessórios & Moda Íntima',
+        description: 'Gloss Ted Vivai Mel, bolsas estruturadas, moda íntima e linha praia para finalizar cada detalhe da sua produção.',
+        coverImg: 'novo9.jpg',
+        items: [
+          { name: 'Gloss Ted Vivai Mel', brand: 'Beleza & Charme', price: 'R$ 14,90', note: 'Embalagem colecionável em formato de potinho de mel com brilho labial hidratante.', sizes: ['Único'], angles: [{ label: 'Detalhe', src: 'novo9.jpg' }] },
+          { name: 'Linha Moda Íntima & Praia', brand: 'Estilo & Libídus', price: 'Consulte na loja', note: 'Lingeries, biquínis, maiôs e peças confortáveis.', sizes: ['P', 'M', 'G', 'GG'], angles: [{ label: 'Destaque', src: 'estilo12.jpg' }] }
+        ]
+      },
+      {
+        id: 7,
         filter: 'fitness-masculino',
-        tag: 'Cofre Bruna Bia Ativa',
-        title: 'Moda Fitness | Bruna Bia Ativa',
-        description: 'Roupas para o dia a dia, lazer e trabalho com conforto. Peças comfy e moda fitness versátil.',
+        tag: 'Cofre Fitness & Moda Masculina',
+        title: 'Bruna Bia Ativa & Linha Masculina',
+        description: 'Conjuntos fitness de alta compressão, peças comfy e moda masculina casual e esportiva para toda a família.',
         coverImg: 'estilo11.jpg',
         items: [
-          { name: 'Coleção Bruna Bia Ativa', brand: 'Bruna Bia Ativa', price: 'Consulte na loja', note: 'Conjuntos comfy e leggings de alta elasticidade.', sizes: ['P', 'M', 'G', 'GG'], angles: [{ label: 'Destaque', src: 'estilo11.jpg' }] }
+          { name: 'Coleção Bruna Bia Ativa', brand: 'Moda Fitness Feminina', price: 'Consulte na loja', note: 'Conjuntos comfy e leggings de alta elasticidade.', sizes: ['P', 'M', 'G', 'GG'], angles: [{ label: 'Destaque', src: 'estilo11.jpg' }] },
+          { name: 'Linha Casual & Esportiva Libidus', brand: 'Moda Masculina & Casual', price: 'Consulte na loja', note: 'Camisetas, bermudas tecnológicas e polos.', sizes: ['P', 'M', 'G', 'GG'], angles: [{ label: 'Destaque', src: 'estilo10.jpg' }] }
         ]
-      },
-      {
-        id: 9,
-        filter: 'acessorios-intima',
-        tag: 'Cofre Moda Íntima & Praia',
-        title: 'Moda Íntima & Praia | Feminina e Masculina',
-        description: 'Conforto e estilo em todos os momentos! Lingeries, cuecas, biquínis, maiôs e sungas.',
-        coverImg: 'estilo12.jpg',
-        items: []
       }
     ];
 
